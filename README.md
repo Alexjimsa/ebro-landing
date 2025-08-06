@@ -1,4 +1,4 @@
-# Ebro Landing V1
+# Ebro Landing
 
 Simple landing page inspired by the Spanish car brand Ebro.  
 Built in one day as a practice project to train fast execution and beat perfectionism.
